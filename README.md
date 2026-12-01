@@ -94,6 +94,7 @@ curl -u cliente:cliente123 -X POST localhost:8080/api/citas \
 
 El sistema de notificaciones (recordatorios y promociones) del caso no forma parte de las entidades evaluadas esta semana
 y queda como trabajo futuro.
+...
 
 ## Integración continua
 
